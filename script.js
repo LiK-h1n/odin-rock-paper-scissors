@@ -20,3 +20,6 @@ function getHumanChoice() {
     choice = choice.trim().toLowerCase();
     return choice;
 }
+
+let humanScore = 0;
+let computerScore = 0;
