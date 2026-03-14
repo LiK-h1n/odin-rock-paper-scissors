@@ -1,9 +1,5 @@
 function getComputerChoice() {
-  let choice = (Math.floor(Math.random() * 10) % 3) + 1;
-
-  while (choice === 9) {
-    choice = (Math.floor(Math.random() * 10) % 3) + 1;
-  }
+  let choice = Math.floor(Math.random() * 3) + 1;
 
   switch (choice) {
     case 1:
