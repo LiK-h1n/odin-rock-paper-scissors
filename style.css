@@ -49,6 +49,7 @@ table, th, td {
 }
 
 #message {
+    flex-direction: column;
     background-color: #6c757d;
     padding: 10px;
     flex: 1;
