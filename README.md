@@ -5,4 +5,5 @@ This is a simple JavaScript project to create the game "Rock, Paper, Scissors". 
 
 ## Skills Demonstrated
 - HTML
+- CSS
 - JavaScript
