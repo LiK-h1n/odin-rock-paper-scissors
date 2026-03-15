@@ -8,10 +8,10 @@
     <title>Document</title>
   </head>
   <body>
-    <div class="title">
+    <div id="title">
       <h1>Rock Paper Scissors</h1>
     </div>
-    <div class="score">
+    <div id="score">
       <h2>Score</h2>
       <table>
         <tr>
@@ -20,19 +20,23 @@
           <th>L</th>
         </tr>
         <tr>
-          <td>1</td>
-          <td>2</td>
-          <td>0</td>
+          <td id="win">0</td>
+          <td id="tie">0</td>
+          <td id="loss">0</td>
         </tr>
       </table>
     </div>
-    <div class="message">
-      <p>Pick a choice to begin!</p>
+    <div id="message">
+      <p id="result">Pick a choice to begin!</p>
     </div>
-    <div class="choice">
-      <button><img src="images/rock.png"></button>
-      <button><img src="images/paper.png"></button>
-      <button><img src="images/scissors.png"></button>
+    <div id="choice">
+      <button class="rock"><img src="images/rock.png" class="rock" /></button>
+      <button class="paper">
+        <img src="images/paper.png" class="paper" />
+      </button>
+      <button class="scissors">
+        <img src="images/scissors.png" class="scissors" />
+      </button>
     </div>
   </body>
 </html>

@@ -16,12 +16,12 @@ img {
   height: 300px;
 }
 
-.title, .message, .choice {
+#title, #message, #choice {
     display: flex;
     justify-content: center;
 }
 
-.score {
+#score {
     background-color: #495057;
     display: flex;
     flex-direction: column;
@@ -39,7 +39,7 @@ table, th, td {
   text-align: center;
 }
 
-.title {
+#title {
     background-color: #212529;
     padding: 25px;
     flex: 1;
@@ -48,7 +48,7 @@ table, th, td {
     font-size: 32px;
 }
 
-.message {
+#message {
     background-color: #6c757d;
     padding: 10px;
     flex: 1;
@@ -56,7 +56,7 @@ table, th, td {
     font-size: 24px;
 }
 
-.choice {
+#choice {
     background-color: #343a40;
     flex-wrap: wrap;
     gap: 50px;
